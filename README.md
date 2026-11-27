@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Mahnoor Khan! 👋
 
-<!--
-**Mahnoor-kha/Mahnoor-kha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science Student** at SZABIST | Passionate about coding, problem-solving, and building real-world projects.
 
-Here are some ideas to get you started:
+### 🛠️ Languages & Tools I'm Learning
+- 🐍 **Python**
+- ⚙️ **C++**
+- ☕ **Java**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Current Focus
+- Mastering Data Structures & Algorithms
+- Building my first coding projects
+- **Motto:** *Code • Learn • Grow* ✨
+
+### 📫 How to reach me
+- Email: mk6645909@gmail.com
+
